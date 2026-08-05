@@ -1,0 +1,10 @@
+pyrogram>=2.0.106
+TgCrypto>=1.2.5
+motor>=3.5.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+python-dotenv>=1.0.1
+qrcode[pil]>=7.4.2
+deep-translator>=1.11.4
+wikipedia>=1.4.0
+yt-dlp>=2024.7.1

@@ -1,0 +1,18 @@
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+  powers:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./sessions:/app/sessions
+volumes:
+  mongo_data:
